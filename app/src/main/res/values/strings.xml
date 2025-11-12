@@ -1,0 +1,8 @@
+<resources>
+    <string name="settings">Configuració</string>
+    <string name="view_settings">Veure opcions</string>
+    <string name="name_surname">Nom i Cognoms</string>
+    <string name="starwars_races">Races preferides Star Wars</string>
+    <string name="notifications">Notificació de notícies d\'Star Wars</string>
+    <string name="favorite_movie">Pel·lícula d\'Star Wars preferida</string>
+</resources>

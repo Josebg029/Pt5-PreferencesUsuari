@@ -1,0 +1,83 @@
+<resources>
+    ...
+    <string-array name="starwars_races">
+        <item>Ewok</item>
+        <item>Gen\'Dai</item>
+        <item>Genosià</item>
+        <item>Gorax</item>
+        <item>Gungan</item>
+        <item>Hutt</item>
+        <item>Jawa</item>
+        <item>Kel tor</item>
+        <item>Mandalorians</item>
+        <item>Massiff</item>
+        <item>Mon Calamari</item>
+        <item>Moradors de les sorres</item>
+        <item>Neimoidians</item>
+        <item>Porg</item>
+        <item>Quarren</item>
+        <item>Rakatan</item>
+        <item>Rancor</item>
+        <item>Teek</item>
+        <item>Sarlacc</item>
+        <item>Tauntaun</item>
+        <item>Ugnaught</item>
+        <item>Wampa</item>
+        <item>Weequay</item>
+        <item>Wookiee</item>
+        <item>Yuuzhan vong</item>
+        <item>Yuzzum</item>
+        <item>Zabrak</item>
+    </string-array>
+    <string-array name="starwars_races_values">
+        <item>Ewok</item>
+        <item>Gen\'Dai</item>
+        <item>Genosià</item>
+        <item>Gorax</item>
+        <item>Gungan</item>
+        <item>Hutt</item>
+        <item>Jawa</item>
+        <item>Kel tor</item>
+        <item>Mandalorians</item>
+        <item>Massiff</item>
+        <item>Mon Calamari</item>
+        <item>Moradors de les sorres</item>
+        <item>Neimoidians</item>
+        <item>Porg</item>
+        <item>Quarren</item>
+        <item>Rakatan</item>
+        <item>Rancor</item>
+        <item>Teek</item>
+        <item>Sarlacc</item>
+        <item>Tauntaun</item>
+        <item>Ugnaught</item>
+        <item>Wampa</item>
+        <item>Weequay</item>
+        <item>Wookiee</item>
+        <item>Yuuzhan vong</item>
+        <item>Yuzzum</item>
+        <item>Zabrak</item>
+    </string-array>
+    <string-array name="starwars_movies">
+        <item>La Amenaza Fantasma</item>
+        <item>El Ataque de los Clones</item>
+        <item>La Venganza de los Sith</item>
+        <item>Una nueva esperanza</item>
+        <item>El Imperio Contraataca</item>
+        <item>El Retorno del Jedi</item>
+        <item>El Despertar de la Fuerza</item>
+        <item>Los Últimos Jedi</item>
+        <item>El Ascenso de Skywalker</item>
+    </string-array>
+    <string-array name="starwars_movies_values">
+        <item>La Amenaza Fantasma</item>
+        <item>El Ataque de los Clones</item>
+        <item>La Venganza de los Sith</item>
+        <item>Una nueva esperanza</item>
+        <item>El Imperio Contraataca</item>
+        <item>El Retorno del Jedi</item>
+        <item>El Despertar de la Fuerza</item>
+        <item>Los Últimos Jedi</item>
+        <item>El Ascenso de Skywalker</item>
+    </string-array>
+</resources>

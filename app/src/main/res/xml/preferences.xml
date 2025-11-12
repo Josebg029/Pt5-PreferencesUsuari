@@ -1,0 +1,30 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <EditTextPreference
+        android:key="name_surname"
+        android:title="Nombre y Apellidos"
+        android:dialogTitle="Introduce tu nombre y apellidos"
+        android:defaultValue="" />
+
+    <MultiSelectListPreference
+        android:key="starwars_races"
+        android:title="@string/starwars_races"
+        android:dialogTitle="@string/starwars_races"
+        android:entries="@array/starwars_races"
+        android:entryValues="@array/starwars_races_values"
+        android:defaultValue="@array/starwars_races_values" />
+
+    <SwitchPreferenceCompat
+        android:key="notifications"
+        android:title="@string/notifications"
+        android:defaultValue="false"/>
+
+    <ListPreference
+        android:key="favorite_movie"
+        android:title="@string/favorite_movie"
+        android:dialogTitle="@string/favorite_movie"
+        android:entries="@array/starwars_movies"
+        android:entryValues="@array/starwars_movies_values"
+        android:defaultValue=""/>
+
+</PreferenceScreen>
